@@ -1,0 +1,10 @@
+.{
+    .name = "unlimited_ai_image_1k_guide",
+    .version = "0.1.2",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "README.md",
+        "LICENSE",
+    },
+}
